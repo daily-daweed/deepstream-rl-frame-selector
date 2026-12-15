@@ -206,6 +206,7 @@ This project is being published as modular, interconnected repositories:
 | **DeepStream Multi-Cam Face Pipeline** | Production C++17 / DeepStream / TensorRT / CUDA / FAISS / Redis edge pipeline | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
 | **Central Monitoring Dashboard** | Web dashboard, TCP event ingest & alert management | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
 | **Virtual RTSP Multi-Camera Streamer** | MediaMTX + FFmpeg hardware-ready virtual camera simulator for testing | [daily-daweed/virtual-rtsp-cameras](https://github.com/daily-daweed/virtual-rtsp-cameras) |
+| **All-in-One Docker Suite** | Full Docker Compose + Git Submodules stack with live demo GIF | [daily-daweed/jetson-face-surveillance-suite](https://github.com/daily-daweed/jetson-face-surveillance-suite) |
 
 ---
 

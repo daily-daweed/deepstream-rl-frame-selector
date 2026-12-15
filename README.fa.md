@@ -205,6 +205,7 @@ python export_policy.py \
 | **DeepStream Multi-Cam Face Pipeline** | پایپ‌لاین بلادرنگ C++17 / DeepStream / TensorRT / CUDA / FAISS / Redis روی لبه | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
 | **داشبورد و سرور مانیتورینگ مرکزی** | دریافت رویدادهای TCP، مدیریت گالری و نمایش هشدارها | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
 | **Virtual RTSP Multi-Camera Streamer** | شبیه‌ساز استریم چنددوربینه با MediaMTX و FFmpeg برای تست پایپ‌لاین | [daily-daweed/virtual-rtsp-cameras](https://github.com/daily-daweed/virtual-rtsp-cameras) |
+| **پکیج جامع داکر (All-in-One Suite)** | راه‌اندازی کل ۴ ماژول با Docker Compose و ساب‌ماژول‌ها + دمو GIF | [daily-daweed/jetson-face-surveillance-suite](https://github.com/daily-daweed/jetson-face-surveillance-suite) |
 
 ---
 
