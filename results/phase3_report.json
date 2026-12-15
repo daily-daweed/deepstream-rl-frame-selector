@@ -1,0 +1,213 @@
+{
+  "fold_a_unseen_5cam": [
+    {
+      "name": "Immediate (Frame 0)",
+      "episodes": 383,
+      "mean_reward": 0.9117834652359513,
+      "known_acc_pct": 9.803921568627452,
+      "known_mean_sim": 0.19620314711595283,
+      "known_mean_margin": -0.0005059508131999595,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.18546612879418464,
+      "unk_mean_self_sim": 0.41755003779593586,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 20.222128526971485
+    },
+    {
+      "name": "C++ Production Baseline",
+      "episodes": 383,
+      "mean_reward": 1.2349730602825904,
+      "known_acc_pct": 39.21568627450981,
+      "known_mean_sim": 0.3685377530899702,
+      "known_mean_margin": 0.1261370054939214,
+      "unk_far_pct": 1.2048192771084338,
+      "unk_mean_confuser": 0.21023864426975508,
+      "unk_mean_self_sim": 0.5952416001819074,
+      "mean_wait_frames": 9.297650130548304,
+      "mean_wait_ms": 1115.7180156657964,
+      "vanish_pct": 41.253263707571804,
+      "mean_q": 41.15123416611794
+    },
+    {
+      "name": "RL (PPO Unseen 5-Cam)",
+      "episodes": 383,
+      "mean_reward": 1.5916640537663507,
+      "known_acc_pct": 60.78431372549019,
+      "known_mean_sim": 0.4151054170786166,
+      "known_mean_margin": 0.16312138341805515,
+      "unk_far_pct": 2.4096385542168677,
+      "unk_mean_confuser": 0.22796815523810415,
+      "unk_mean_self_sim": 0.6357179326622422,
+      "mean_wait_frames": 7.389033942558747,
+      "mean_wait_ms": 886.6840731070497,
+      "vanish_pct": 21.671018276762403,
+      "mean_q": 33.184706376675834,
+      "balanced_reward": 1.441871960192433
+    },
+    {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 383,
+      "mean_reward": 3.0107307895121727,
+      "known_acc_pct": 92.15686274509804,
+      "known_mean_sim": 0.5712057464555198,
+      "known_mean_margin": 0.29458436808165384,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.21399756419999771,
+      "unk_mean_self_sim": 0.8101280776682838,
+      "mean_wait_frames": 9.313315926892951,
+      "mean_wait_ms": 1117.597911227154,
+      "vanish_pct": 0.0,
+      "mean_q": 41.94170862202856
+    }
+  ],
+  "fold_a_actions": {
+    "0": 83,
+    "1": 32,
+    "2": 268
+  },
+  "fold_b_unseen_cam04": [
+    {
+      "name": "Immediate (Frame 0)",
+      "episodes": 843,
+      "mean_reward": 1.0050843255752642,
+      "known_acc_pct": 40.0,
+      "known_mean_sim": 0.3415176682546735,
+      "known_mean_margin": 0.10320343834432688,
+      "unk_far_pct": 2.464788732394366,
+      "unk_mean_confuser": 0.23444312039605328,
+      "unk_mean_self_sim": 0.48633688196218505,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 52.36869830451685
+    },
+    {
+      "name": "C++ Production Baseline",
+      "episodes": 843,
+      "mean_reward": 1.4325498004390682,
+      "known_acc_pct": 48.0,
+      "known_mean_sim": 0.3930767480233176,
+      "known_mean_margin": 0.14156747530807148,
+      "unk_far_pct": 4.049295774647888,
+      "unk_mean_confuser": 0.2561134381062338,
+      "unk_mean_self_sim": 0.6465696570148666,
+      "mean_wait_frames": 4.913404507710558,
+      "mean_wait_ms": 589.608540925267,
+      "vanish_pct": 7.829181494661921,
+      "mean_q": 63.2280960399768
+    },
+    {
+      "name": "RL (PPO Unseen Cam04)",
+      "episodes": 843,
+      "mean_reward": 1.81070368205955,
+      "known_acc_pct": 66.54545454545455,
+      "known_mean_sim": 0.48023709026927297,
+      "known_mean_margin": 0.2122828525033864,
+      "unk_far_pct": 5.105633802816902,
+      "unk_mean_confuser": 0.2693469168119867,
+      "unk_mean_self_sim": 0.6647699044207374,
+      "mean_wait_frames": 6.415183867141162,
+      "mean_wait_ms": 769.8220640569394,
+      "vanish_pct": 6.405693950177936,
+      "mean_q": 58.65755190911525,
+      "balanced_reward": 1.7590546303353973
+    },
+    {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 843,
+      "mean_reward": 3.351374854739945,
+      "known_acc_pct": 94.9090909090909,
+      "known_mean_sim": 0.5955053688314828,
+      "known_mean_margin": 0.32162062829191035,
+      "unk_far_pct": 0.17605633802816903,
+      "unk_mean_confuser": 0.2470935364975266,
+      "unk_mean_self_sim": 0.8436703679847045,
+      "mean_wait_frames": 11.472123368920522,
+      "mean_wait_ms": 1376.6548042704626,
+      "vanish_pct": 0.0,
+      "mean_q": 65.43171390746129
+    }
+  ],
+  "fold_b_actions": {
+    "0": 54,
+    "1": 598,
+    "2": 191
+  },
+  "full_8cam_suite": [
+    {
+      "name": "Immediate (Frame 0)",
+      "episodes": 1251,
+      "mean_reward": 0.9996077368570462,
+      "known_acc_pct": 35.2760736196319,
+      "known_mean_sim": 0.3187844149476957,
+      "known_mean_margin": 0.08697896335342545,
+      "unk_far_pct": 1.5135135135135136,
+      "unk_mean_confuser": 0.21560648547636496,
+      "unk_mean_self_sim": 0.4661615839796896,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 41.86769463289842
+    },
+    {
+      "name": "C++ Production Baseline",
+      "episodes": 1251,
+      "mean_reward": 1.3715660045940317,
+      "known_acc_pct": 46.62576687116564,
+      "known_mean_sim": 0.38923782550307,
+      "known_mean_margin": 0.13915350610401733,
+      "unk_far_pct": 2.918918918918919,
+      "unk_mean_confuser": 0.23789524423109518,
+      "unk_mean_self_sim": 0.628606204481141,
+      "mean_wait_frames": 6.289368505195843,
+      "mean_wait_ms": 754.7242206235012,
+      "vanish_pct": 19.344524380495603,
+      "mean_q": 56.0447444000976
+    },
+    {
+      "name": "RL (PPO Full 8-Cam Best)",
+      "episodes": 1251,
+      "mean_reward": 1.6904247125310086,
+      "known_acc_pct": 71.16564417177914,
+      "known_mean_sim": 0.5023471346707797,
+      "known_mean_margin": 0.23234792284530364,
+      "unk_far_pct": 4.54054054054054,
+      "unk_mean_confuser": 0.2583965786244418,
+      "unk_mean_self_sim": 0.6772867276136939,
+      "mean_wait_frames": 9.928856914468426,
+      "mean_wait_ms": 1191.462829736211,
+      "vanish_pct": 23.181454836131095,
+      "mean_q": 51.29227252810789,
+      "balanced_reward": 1.812460893517327
+    },
+    {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 1251,
+      "mean_reward": 3.2504969600489675,
+      "known_acc_pct": 94.47852760736197,
+      "known_mean_sim": 0.5917038941653046,
+      "known_mean_margin": 0.3173910293019622,
+      "unk_far_pct": 0.10810810810810811,
+      "unk_mean_confuser": 0.23458013011797055,
+      "unk_mean_self_sim": 0.8338323219543373,
+      "mean_wait_frames": 10.7242206235012,
+      "mean_wait_ms": 1286.906474820144,
+      "vanish_pct": 0.0,
+      "mean_q": 57.75039985864092
+    }
+  ],
+  "full_8cam_actions": {
+    "0": 290,
+    "1": 475,
+    "2": 486
+  },
+  "multi_seed_mean": {
+    "mean_reward": 1.6292616287129762,
+    "known_acc_pct": 71.06339468302657,
+    "unk_far_pct": 4.864864864864865,
+    "mean_wait_frames": 9.935784705568878
+  },
+  "checkpoint": "checkpoints/ppo_golden_shot_best.pt"
+}

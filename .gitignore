@@ -1,0 +1,37 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Private face galleries & identity images (privacy protection)
+gallery/
+virtual_gallery/
+virtual_gallery_720p/
+virtual_gallery_1080p/
+results/grid_720p/
+results/grid_1080p/
+results/*grid*.jpg
+results/*grid*.png
+
+# Local extracted datasets & gallery binaries
+data/*.npz
+data/*.npy
+data/*.bin
+data/*.json
+
+# Compiled C++ benchmark executables & temporary parity files
+exported/bench_policy
+exported_720p/bench_policy
+exported_twoshot/bench_policy
+**/_parity_*.bin
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

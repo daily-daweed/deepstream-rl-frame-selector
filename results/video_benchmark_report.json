@@ -1,0 +1,57 @@
+{
+  "cpp": {
+    "mode": "cpp",
+    "video": "cctv_test_01.mkv",
+    "frames_decoded": 5001,
+    "total_sec": 64.42962744599936,
+    "effective_fps": 232.8587110421292,
+    "processed_fps": 77.6195703473764,
+    "t_decode_s": 15.106511829020747,
+    "t_det_s": 46.268834284135664,
+    "t_feat_policy_ms_per_face": 0.060798870642415494,
+    "t_arcface_s": 0.3169753980000678,
+    "faces_evaluated": 2683,
+    "arcface_calls": 172,
+    "valid_tracks": 172,
+    "recognized_tracks": 22,
+    "unique_ids_matched": [
+      "1016",
+      "1017",
+      "VIRTUAL_003",
+      "VIRTUAL_006",
+      "VIRTUAL_010"
+    ],
+    "mean_matched_sim": 0.5640648142857985,
+    "vanished_pct": 10.465116279069768,
+    "mean_wait_frames": 7.854651162790698,
+    "mean_wait_ms": 942.5581395348837
+  },
+  "rl": {
+    "mode": "rl",
+    "video": "cctv_test_01.mkv",
+    "frames_decoded": 5001,
+    "total_sec": 65.83310988800076,
+    "effective_fps": 227.89444438404936,
+    "processed_fps": 75.96481479468312,
+    "t_decode_s": 13.70528994090273,
+    "t_det_s": 45.11112457300624,
+    "t_feat_policy_ms_per_face": 1.5215117459128376,
+    "t_arcface_s": 0.26397041004747734,
+    "faces_evaluated": 3208,
+    "arcface_calls": 236,
+    "valid_tracks": 235,
+    "recognized_tracks": 34,
+    "unique_ids_matched": [
+      "1005",
+      "1016",
+      "VIRTUAL_003",
+      "VIRTUAL_006",
+      "VIRTUAL_010",
+      "VIRTUAL_011"
+    ],
+    "mean_matched_sim": 0.5707422249457416,
+    "vanished_pct": 31.48936170212766,
+    "mean_wait_frames": 11.906382978723403,
+    "mean_wait_ms": 1428.7659574468084
+  }
+}

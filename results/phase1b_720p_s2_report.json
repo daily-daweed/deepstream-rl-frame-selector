@@ -1,0 +1,321 @@
+{
+  "tag": "720p_s2",
+  "dataset": "data/episodes_720p_s2.npz",
+  "episodes_total": 933,
+  "known_total": 373,
+  "unknown_total": 560,
+  "regressor_holdout": {
+    "fold_a": {
+      "known_mean_pearson_r": 0.6459198051983362,
+      "known_pair_rank_acc_pct": 76.88166503069985,
+      "unknown_pair_rank_acc_pct": 62.7599000859948
+    },
+    "fold_b": {
+      "known_mean_pearson_r": 0.4441630653125323,
+      "known_pair_rank_acc_pct": 66.80481892539565,
+      "unknown_pair_rank_acc_pct": 85.0822583930183
+    }
+  },
+  "fold_a_unseen": {
+    "immediate": {
+      "name": "Immediate (Frame 0)",
+      "episodes": 448,
+      "mean_reward": 1.061571058007271,
+      "known_acc_pct": 7.4074074074074066,
+      "known_mean_sim": 0.2022072098787046,
+      "known_mean_margin": -0.0038427834709485373,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.16139238274793336,
+      "unk_mean_self_sim": 0.4577831530442395,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 23.123316813792503
+    },
+    "cpp_baseline": {
+      "name": "C++ Production Baseline",
+      "episodes": 448,
+      "mean_reward": 1.3349058699214673,
+      "known_acc_pct": 12.962962962962962,
+      "known_mean_sim": 0.2758102890242029,
+      "known_mean_margin": 0.055167984355379035,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.1780592608761969,
+      "unk_mean_self_sim": 0.5792093428872942,
+      "mean_wait_frames": 10.995535714285714,
+      "mean_wait_ms": 879.6428571428571,
+      "vanish_pct": 29.910714285714285,
+      "mean_q": 45.29930734208652
+    },
+    "oneshot_rl": {
+      "name": "1-Shot RL (Unseen Multi-Cam)",
+      "episodes": 448,
+      "mean_reward": 1.6981045693986334,
+      "known_acc_pct": 22.22222222222222,
+      "known_mean_sim": 0.321031141301824,
+      "known_mean_margin": 0.08437270878089799,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.1766775308867094,
+      "unk_mean_self_sim": 0.6267465007831792,
+      "mean_wait_frames": 8.410714285714286,
+      "mean_wait_ms": 672.8571428571429,
+      "vanish_pct": 13.169642857142858,
+      "mean_q": 33.23599392601422,
+      "balanced_reward": 0.31426714306079817
+    },
+    "twoshot_rl": {
+      "name": "2-Shot Fusion RL (Unseen Multi-Cam)",
+      "episodes": 448,
+      "mean_reward": 1.7012897290315663,
+      "known_acc_pct": 35.18518518518518,
+      "shot1_only_known_acc_pct": 27.77777777777778,
+      "rescued_known_count": 5,
+      "known_mean_sim": 0.3671304483173622,
+      "known_mean_margin": 0.12662629993563448,
+      "unk_far_pct": 0.0,
+      "unk_anyshot_far_pct": 0.0,
+      "unk_mean_confuser": 0.17922488458189867,
+      "unk_mean_self_sim": 0.6555573798947717,
+      "mean_wait_frames": 15.232142857142858,
+      "mean_wait_ms": 1218.5714285714287,
+      "vanish_pct": 25.446428571428573,
+      "mean_shots_per_track": 1.1160714285714286,
+      "second_shot_pct": 11.607142857142858,
+      "mean_q": 36.158506585018976,
+      "balanced_reward": 0.6966092578012772
+    },
+    "oracle": {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 448,
+      "mean_reward": 3.0019245472329956,
+      "known_acc_pct": 77.77777777777779,
+      "known_mean_sim": 0.48889977595320455,
+      "known_mean_margin": 0.23574619892018814,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.1806106931213195,
+      "unk_mean_self_sim": 0.8407343304503312,
+      "mean_wait_frames": 13.783482142857142,
+      "mean_wait_ms": 1102.6785714285713,
+      "vanish_pct": 0.0,
+      "mean_q": 48.06124608005796
+    },
+    "oneshot_actions": {
+      "0": 59,
+      "1": 13,
+      "2": 376
+    },
+    "twoshot_actions": {
+      "0": 128,
+      "1": 37,
+      "2": 32,
+      "3": 251
+    }
+  },
+  "fold_b_unseen_cam04": {
+    "immediate": {
+      "name": "Immediate (Frame 0)",
+      "episodes": 421,
+      "mean_reward": 0.38071633857557396,
+      "known_acc_pct": 37.0253164556962,
+      "known_mean_sim": 0.3418428477465729,
+      "known_mean_margin": 0.12081752453423754,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.1944955275172279,
+      "unk_mean_self_sim": 0.3490622873551079,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 56.415390759918864
+    },
+    "cpp_baseline": {
+      "name": "C++ Production Baseline",
+      "episodes": 421,
+      "mean_reward": 0.8094509988851647,
+      "known_acc_pct": 44.303797468354425,
+      "known_mean_sim": 0.3847565481047252,
+      "known_mean_margin": 0.14677842522535142,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.20507282756623768,
+      "unk_mean_self_sim": 0.43814758148399136,
+      "mean_wait_frames": 4.280285035629453,
+      "mean_wait_ms": 342.4228028503563,
+      "vanish_pct": 0.0,
+      "mean_q": 65.4606877551226
+    },
+    "oneshot_rl": {
+      "name": "1-Shot RL (Unseen Cam04)",
+      "episodes": 421,
+      "mean_reward": 1.4264689657533167,
+      "known_acc_pct": 54.43037974683544,
+      "known_mean_sim": 0.4350367983747156,
+      "known_mean_margin": 0.1919946798913275,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.21561584501039413,
+      "unk_mean_self_sim": 0.5033222126375352,
+      "mean_wait_frames": 5.194774346793349,
+      "mean_wait_ms": 415.58194774346794,
+      "vanish_pct": 0.0,
+      "mean_q": 63.373926520630754,
+      "balanced_reward": 1.6302448387585562
+    },
+    "twoshot_rl": {
+      "name": "2-Shot Fusion RL (Unseen Cam04)",
+      "episodes": 421,
+      "mean_reward": 1.611654048992282,
+      "known_acc_pct": 61.39240506329114,
+      "shot1_only_known_acc_pct": 55.69620253164557,
+      "rescued_known_count": 22,
+      "known_mean_sim": 0.46316062097873867,
+      "known_mean_margin": 0.20895792102983482,
+      "unk_far_pct": 0.0,
+      "unk_anyshot_far_pct": 0.0,
+      "unk_mean_confuser": 0.22148576322056,
+      "unk_mean_self_sim": 0.5482546457311227,
+      "mean_wait_frames": 11.178147268408551,
+      "mean_wait_ms": 894.2517814726841,
+      "vanish_pct": 0.0,
+      "mean_shots_per_track": 1.7695961995249405,
+      "second_shot_pct": 76.95961995249407,
+      "mean_q": 63.06544317032549,
+      "balanced_reward": 1.7544017951117312
+    },
+    "oracle": {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 421,
+      "mean_reward": 3.5760967507124293,
+      "known_acc_pct": 90.18987341772153,
+      "known_mean_sim": 0.5888086857769308,
+      "known_mean_margin": 0.3265617776049089,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.22645743162859053,
+      "unk_mean_self_sim": 0.8543817780823225,
+      "mean_wait_frames": 18.63420427553444,
+      "mean_wait_ms": 1490.7363420427553,
+      "vanish_pct": 0.0,
+      "mean_q": 69.44707827896517
+    },
+    "oneshot_actions": {
+      "0": 0,
+      "1": 354,
+      "2": 67
+    },
+    "twoshot_actions": {
+      "0": 1,
+      "1": 318,
+      "2": 7,
+      "3": 95
+    }
+  },
+  "full_suite": {
+    "immediate": {
+      "name": "Immediate (Frame 0)",
+      "episodes": 933,
+      "mean_reward": 0.8165036095276361,
+      "known_acc_pct": 33.24396782841823,
+      "known_mean_sim": 0.3248872453529118,
+      "known_mean_margin": 0.10699787436317822,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.16900875250409755,
+      "unk_mean_self_sim": 0.45663035716362566,
+      "mean_wait_frames": 0.0,
+      "mean_wait_ms": 0.0,
+      "vanish_pct": 0.0,
+      "mean_q": 38.55639777638393
+    },
+    "cpp_baseline": {
+      "name": "C++ Production Baseline",
+      "episodes": 933,
+      "mean_reward": 1.138982932114852,
+      "known_acc_pct": 40.21447721179624,
+      "known_mean_sim": 0.3718987616720352,
+      "known_mean_margin": 0.137534673507987,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.1822373095367636,
+      "unk_mean_self_sim": 0.5650539816140996,
+      "mean_wait_frames": 7.973204715969989,
+      "mean_wait_ms": 637.8563772775991,
+      "vanish_pct": 17.256162915326904,
+      "mean_q": 54.261570882439486
+    },
+    "oneshot_rl_best": {
+      "name": "1-Shot RL (seed=42)",
+      "episodes": 933,
+      "mean_reward": 1.8072206832114044,
+      "known_acc_pct": 57.10455764075068,
+      "known_mean_sim": 0.4541734225483706,
+      "known_mean_margin": 0.204205279845255,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.18777862437335507,
+      "unk_mean_self_sim": 0.6440490643410678,
+      "mean_wait_frames": 10.32261521972133,
+      "mean_wait_ms": 825.8092175777064,
+      "vanish_pct": 8.681672025723472,
+      "mean_q": 48.62572568380309,
+      "balanced_reward": 1.628530704091368
+    },
+    "twoshot_rl_best": {
+      "name": "2-Shot Fusion RL (seed=42)",
+      "episodes": 933,
+      "mean_reward": 1.9671651585282475,
+      "known_acc_pct": 67.5603217158177,
+      "shot1_only_known_acc_pct": 54.42359249329759,
+      "rescued_known_count": 53,
+      "known_mean_sim": 0.49993936652342613,
+      "known_mean_margin": 0.2357077068317152,
+      "unk_far_pct": 0.0,
+      "unk_anyshot_far_pct": 0.0,
+      "unk_mean_confuser": 0.1921932715922594,
+      "unk_mean_self_sim": 0.6694674542522989,
+      "mean_wait_frames": 19.85209003215434,
+      "mean_wait_ms": 1588.1672025723472,
+      "vanish_pct": 14.89817792068596,
+      "mean_shots_per_track": 1.5069667738478028,
+      "second_shot_pct": 50.69667738478028,
+      "mean_q": 50.825233621995935,
+      "balanced_reward": 1.9135376092160927
+    },
+    "oracle": {
+      "name": "Theoretical Oracle Ceiling",
+      "episodes": 933,
+      "mean_reward": 3.2749848141889517,
+      "known_acc_pct": 88.47184986595174,
+      "known_mean_sim": 0.5767945565742718,
+      "known_mean_margin": 0.3171263868263835,
+      "unk_far_pct": 0.0,
+      "unk_mean_confuser": 0.18762078879933272,
+      "unk_mean_self_sim": 0.8514887394084196,
+      "mean_wait_frames": 15.90246516613076,
+      "mean_wait_ms": 1272.1972132904607,
+      "vanish_pct": 0.0,
+      "mean_q": 57.394180620853795
+    },
+    "oneshot_actions": {
+      "0": 81,
+      "1": 166,
+      "2": 686
+    },
+    "twoshot_actions": {
+      "0": 165,
+      "1": 359,
+      "2": 135,
+      "3": 274
+    },
+    "oneshot_3seed_mean": {
+      "known_acc_pct": 56.30026809651475,
+      "unk_far_pct": 0.0,
+      "vanish_pct": 10.039299749910683,
+      "mean_reward": 1.7806980325772679
+    },
+    "twoshot_3seed_mean": {
+      "known_acc_pct": 65.68364611260054,
+      "unk_far_pct": 0.0,
+      "vanish_pct": 14.719542693819221,
+      "mean_shots_per_track": 1.4698106466595213,
+      "mean_reward": 1.9394263582837221
+    }
+  },
+  "checkpoints": {
+    "oneshot": "checkpoints/ppo_1shot_720p_s2_best.pt",
+    "twoshot": "checkpoints/ppo_twoshot_720p_s2_best.pt"
+  }
+}
