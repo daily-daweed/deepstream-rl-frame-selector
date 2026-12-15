@@ -203,7 +203,7 @@ python export_policy.py \
 | :--- | :--- | :--- |
 | **RL Golden-Shot Selector** *(همین ریپو)* | آموزش RL، ارزیابی، و تولید هدر C++17 برای انتخاب شات طلایی | فعال |
 | **DeepStream Multi-Cam Face Pipeline** | پایپ‌لاین بلادرنگ C++17 / DeepStream / TensorRT / CUDA / FAISS / Redis روی لبه | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
-| **داشبورد و سرور مانیتورینگ مرکزی** | دریافت رویدادهای TCP، مدیریت گالری و نمایش هشدارها | *در ادامه اضافه می‌شود* |
+| **داشبورد و سرور مانیتورینگ مرکزی** | دریافت رویدادهای TCP، مدیریت گالری و نمایش هشدارها | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
 | **Virtual RTSP Multi-Camera Streamer** | شبیه‌ساز استریم چنددوربینه با MediaMTX و FFmpeg برای تست پایپ‌لاین | *به‌زودی* |
 
 ---
