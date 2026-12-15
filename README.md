@@ -209,16 +209,17 @@ This project is being published as modular, interconnected repositories:
 
 ---
 
-## 🤝 Call for Datasets & Contributions
+## 🤝 Contributions, Issues & Dataset Sharing
 
-Notice the gap between our current **`67.56%`** policy and the **`88.47%` theoretical Oracle ceiling**—the main bottleneck is **limited diversity of real surveillance training tracks**, not model capacity.
+If you run into any issues, spot a bug, or have suggestions and ideas to push accuracy or speed even further, **I would truly appreciate your feedback and contributions—let's build and improve this together!**
 
-If you are working on video surveillance, smart retail, or edge face recognition, **contributions of datasets or test benchmarks are warmly welcomed**, especially:
-1. **Unconstrained Multi-Angle CCTV / Surveillance Videos paired with Reference Face Images** of the known subjects appearing in them (varying lighting, overhead angles, walking speeds, occlusions, and distance).
-2. **Hard Negative / Unknown Distractor Clips** to keep pushing Unknown False Accept Rates near zero under real-world compression artifacts.
-3. **Pull Requests & Experiments:** Testing lightweight FIQA signals (such as `CR-FIQA(S)`) as drop-in replacements or priors for `proxy_q`, `1080p` profile benchmarks, and recurrent (`GRU`) temporal policies.
+* **Bug Reports & Feature Ideas:** Please open an [Issue](https://github.com/daily-daweed/deepstream-rl-frame-selector/issues) with details or logs.
+* **Closing the Oracle Gap (`67.56%` → `88.47%`):** Notice that the main bottleneck today is **limited diversity of real surveillance training tracks**, not model capacity. Contributions of benchmarks or datasets are warmly welcomed, especially:
+  1. **Unconstrained Multi-Angle CCTV / Surveillance Videos paired with Reference Face Images** of the known subjects appearing in them (varying lighting, overhead angles, walking speeds, occlusions, and distance).
+  2. **Hard Negative / Unknown Distractor Clips** to keep pushing Unknown False Accept Rates near zero under real-world compression artifacts.
+* **Pull Requests & Experiments:** Testing lightweight FIQA signals (such as `CR-FIQA(S)`) as drop-in replacements or priors for `proxy_q`, `1080p` profile benchmarks, and recurrent (`GRU`) temporal policies.
 
-Feel free to open an Issue or Discussion to collaborate!
+Let's make it better together! 🚀
 
 ---
 
