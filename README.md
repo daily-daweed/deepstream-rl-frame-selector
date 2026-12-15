@@ -205,7 +205,7 @@ This project is being published as modular, interconnected repositories:
 | **RL Golden-Shot Selector** *(this repo)* | Optimal-stopping & 2-shot fusion RL training, evaluation, C++17 header export | Active |
 | **DeepStream Multi-Cam Face Pipeline** | Production C++17 / DeepStream / TensorRT / CUDA / FAISS / Redis edge pipeline | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
 | **Central Monitoring Dashboard** | Web dashboard, TCP event ingest & alert management | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
-| **Virtual RTSP Multi-Camera Streamer** | MediaMTX + FFmpeg hardware-ready virtual camera simulator for testing | *Coming soon* |
+| **Virtual RTSP Multi-Camera Streamer** | MediaMTX + FFmpeg hardware-ready virtual camera simulator for testing | [daily-daweed/virtual-rtsp-cameras](https://github.com/daily-daweed/virtual-rtsp-cameras) |
 
 ---
 
